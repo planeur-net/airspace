@@ -11,8 +11,8 @@ Depuis l’<span style="color:red">**arrêt de la publication des fichiers d’e
 *Une solution alternative, développée par des contributeurs et sans caractère officiel ni garantie, permet néanmoins de récupérer les données utilisées par le visualiseur*. Les tentatives de mises à jour sont effectuées tous les quinze jours. 
 | Date | Etape | Commentaire |
 | --- | --- | --- |
-| 2026-11-16T05:29:43 | MAJ france-exp.txt (ZSM)|
-| 2026-11-16T05:29:43 | Contrôle des nouveautés ZSM sur le SIA|
+| 2026-12-01T14:59:09 | MAJ france-exp.txt (ZSM)|
+| 2026-12-01T14:59:09 | Contrôle des nouveautés ZSM sur le SIA|
 
 
 
