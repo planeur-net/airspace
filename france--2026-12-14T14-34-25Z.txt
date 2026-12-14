@@ -1,4 +1,4 @@
-*version= ae870e1 2026-12-14T14:27:28Z
+*version= e5555b8 2026-12-14T14:34:25Z
 ********************************************************************************
 *                                                                              *
 *                               AIRSPACE OF FRANCE                             *
@@ -4506,7 +4506,6 @@ DP 44:23:30 N 001:04:45 W
 
 ** TMA CHAMBERY Partie 1 (2021/04/22) **
 * CLASSE D DU LUNDI 11H UTC AU JEUDI SOIR
-
 AC D
 AY TMA
 AN TMA CHAMBERY 1
@@ -4529,9 +4528,10 @@ V X=46:03:03 N 005:47:12 E
 DB 45:54:07 N 005:45:29 E,45:55:41 N 005:54:39 E
 DP 45:55:41 N 005:54:39 E
 DP 46:02:56 N 006:09:33 E
+
+
 ** TMA CHAMBERY Partie 1 (2021/04/22) **
 * CLASSE E DE MI-AVRIL  MI-DECEMBRE ET DU LUNDI 11H UTC AU JEUDI SOIR
-
 AC E
 AY TMA
 AN TMA CHAMBERY 1
