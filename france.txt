@@ -1,4 +1,4 @@
-*version= e5555b8 2026-12-14T14:34:25Z
+*version= d70dcfb 2026-12-24T09:09:19+01:00
 ********************************************************************************
 *                                                                              *
 *                               AIRSPACE OF FRANCE                             *
@@ -18983,7 +18983,7 @@ AY R
 AN LF-R169 LARZAC
 AH FL245
 AL GND
-AF 134.375
+AF 134.380
 AG MONTPELLIER INFORMATION
 DP 44:06:00 N 003:16:53 E
 DP 44:04:13 N 003:17:48 E
