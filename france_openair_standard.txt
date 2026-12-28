@@ -1,4 +1,4 @@
-*version= 5babe01 2026-12-24T08:26:29Z
+*version= 4d4ab57 2026-12-28T18:42:26Z
 ********************************************************************************
 *                                                                              *
 *                               AIRSPACE OF FRANCE                             *
@@ -23212,7 +23212,7 @@ DP 45:14:46 N 006:36:22 E
 ** VERCORS (Reserve Naturelle) **
 ** 03/02/2025
 ** Sources: **
-** https://carto.parc-du-vercors.fr/lizmap/index.php/view/map?repository=02&project=deliberations_charte
+** https://carto.parc-du-vercors.fr/lizmap/index.php/view/map?repository=01&project=tvb_vercors
 ** https://carto.parc-du-vercors.fr/lizmap/index.php/lizmap/service?SERVICE=WFS&REQUEST=GetFeature&VERSION=1.0.0&repository=02&project=plan_parc_lizmap&TYPENAME=rnhp_perimetre&OUTPUTFORMAT=application/json
 AC P
 AN PARC/RESERVE  VERCORS 300M/SOL
