@@ -1,4 +1,4 @@
-*version= 4d4ab57 2026-12-28T18:42:26Z
+*version= 1e03046 2026-12-31T15:37:18Z
 ********************************************************************************
 *                                                                              *
 *                               AIRSPACE OF FRANCE                             *
@@ -1024,7 +1024,7 @@ AY CTR
 AN CTR ALBERT BRAY
 AH 2000FT AMSL
 AL GND
-AF 119.655
+AF 136.360
 AG ALBERT TWR
 DP 50:03:18 N 002:43:09 E
 V D=+
