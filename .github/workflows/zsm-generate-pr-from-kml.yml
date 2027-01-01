@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       ZSM_URL:
-        description: 'URL to the ZSM KML file'
+        description: 'URL to the ZSM page or a direct KML file'
         required: true
-        default: 'https://www.stac.aviation-civile.gouv.fr/sites/default/files/zsm_tampon__kml__11__2026__gbeut.kml'
+        default: 'https://www.stac.aviation-civile.gouv.fr/fr/zsm'
   schedule:
     - cron: '0 0 1,16 * *'
 
@@ -42,7 +42,7 @@ jobs:
       - name: Download and convert ZSM KML file
         working-directory: kml2OpenAir
         env:
-          ZSM_URL: ${{ github.event.inputs.ZSM_URL || 'https://www.stac.aviation-civile.gouv.fr/sites/default/files/zsm_tampon__kml__11__2026__gbeut.kml' }}
+          ZSM_URL: ${{ github.event.inputs.ZSM_URL || 'https://www.stac.aviation-civile.gouv.fr/fr/zsm' }}
           OUTPUT_FILE: ../airspace/${{ steps.variables.outputs.filename }}
         run: |
           set -euo pipefail
